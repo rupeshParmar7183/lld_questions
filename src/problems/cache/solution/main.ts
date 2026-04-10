@@ -1,0 +1,21 @@
+
+import { LRUCache } from "./lru_cache";
+import { LFUCache } from "./lfu_cache";
+let lruCache = new LRUCache(2);
+lruCache.put(1, 1);
+lruCache.put(2, 2);
+console.log(lruCache.get(1));
+lruCache.put(3, 3);
+console.log(lruCache.get(2));
+lruCache.put(4, 4);
+console.log(lruCache.get(3));
+console.log(lruCache.get(4));
+let lfuCache = new LFUCache(2);
+lfuCache.put(1, 1);
+lfuCache.put(2, 2);
+console.log(lfuCache.get(1));
+lfuCache.put(3, 3);
+console.log(lfuCache.get(2));
+lfuCache.put(4, 4);
+console.log(lfuCache.get(3));
+console.log(lfuCache.get(4));
