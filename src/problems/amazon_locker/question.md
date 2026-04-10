@@ -1,0 +1,1 @@
+Design a locker system like Amazon Locker where delivery drivers can deposit packages and customers can pick them up using a code.

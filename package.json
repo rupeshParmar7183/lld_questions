@@ -1,0 +1,26 @@
+{
+  "name": "lld-prep-ts",
+  "version": "1.0.0",
+  "description": "Low Level Design Practice in TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node src/problems/rate_limiter/solution/main.ts",
+    "dev": "ts-node-dev --respawn --transpile-only src/problems/rate_limiter/solution/main.ts",
+    "build": "tsc",
+    "run": "node dist/problems/rate_limiter/solution/main.js",
+    "cache": "node dist/problems/cache/solution/main.js",
+    "elevator": "node dist/problems/elevator/solution/main.js",
+    "tic-tac-toe": "node dist/problems/tie_tac_toe/solution/main.js",
+    "amazon-locker": "node dist/problems/amazon_locker/solution/main.js"
+
+  },
+  "keywords": ["lld", "design", "typescript", "interview"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.1",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.3.0"
+  }
+}
